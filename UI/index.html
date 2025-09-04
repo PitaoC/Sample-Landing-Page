@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Solutions - Landing, Terms & Privacy</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            transition: all 0.3s ease;
+        }
+        /* Custom styles for unique design */
+        .hero-bg {
+            background: linear-gradient(45deg, #667eea 0%, #764ba2 100%);
+            background-attachment: fixed;
+        }
+        .nav-link { transition: color 0.3s; }
+        .nav-link:hover { color: #f39c12; }
+        .section { display: none; }
+        .active { display: block; }
+        .fade-in { animation: fadeIn 0.8s ease-in-out; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2rem; }
+            .hero-desc { font-size: 1rem; }
+        }
+        /* Ensure images are responsive and handle fallbacks */
+        img { max-width: 100%; height: auto; }
+        .image-fallback {
+            background-color: #e2e8f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 200px;
+            text-align: center;
+            color: #64748b;
+        }
+        img:nth-child(odd) {
+            border-radius: 20px 0 20px 0; /* Unique rounded corners */
+        }
+        img:nth-child(even) {
+            border-radius: 0 20px 0 20px;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-900">
+    <!-- Header Navigation -->
+    <header class="bg-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-indigo-600">Elite Solutions</div>
+            <div class="space-x-6 hidden md:flex">
+                <button id="nav-landing" class="nav-link text-lg font-semibold text-gray-700">Home</button>
+                <button id="nav-terms" class="nav-link text-lg font-semibold text-gray-700">Terms of Service</button>
+                <button id="nav-privacy" class="nav-link text-lg font-semibold text-gray-700">Privacy Policy</button>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-toggle" class="md:hidden text-2xl">☰</button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden bg-white border-t p-4 hidden">
+            <button id="mobile-nav-landing" class="block nav-link text-lg font-semibold text-gray-700 mb-2">Home</button>
+            <button id="mobile-nav-terms" class="block nav-link text-lg font-semibold text-gray-700 mb-2">Terms of Service</button>
+            <button id="mobile-nav-privacy" class="block nav-link text-lg font-semibold text-gray-700">Privacy Policy</button>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Landing Page Section -->
+        <section id="landing" class="section active fade-in hero-bg text-white min-h-screen flex items-center">
+            <div class="container mx-auto px-4 py-16 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="hero-title text-4xl md:text-6xl font-extrabold mb-6">Empower Your Future with Elite Solutions</h1>
+                    <p class="hero-desc text-lg md:text-xl mb-8 max-w-2xl">
+                        Discover cutting-edge technology and innovative services designed to streamline your operations, enhance productivity, and drive sustainable growth.
+                        From AI-driven analytics to seamless integrations, we're here to transform the way you work and live.
+                    </p>
+                    <button class="bg-yellow-500 hover:bg-yellow-600 text-black font-bold py-3 px-8 rounded-full transition duration-300 shadow-md">
+                        Get Started Today
+                    </button>
+                </div>
+                <div class="image-container">
+                    <img src="https://placehold.co/600x400" alt="Futuristic office environment with holographic screens, diverse team collaborating on innovative projects, glowing blue and green tech elements, high-tech gadgets, and a modern cityscape view through large windows in a sleek building" />
+                    <noscript class="image-fallback">Futuristic tech workspace image not loaded</noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- Terms of Service Section -->
+        <section id="terms" class="section">
+            <div class="container mx-auto px-4 py-16 max-w-4xl">
+                <h2 class="text-4xl font-bold text-indigo-600 mb-8">Terms of Service</h2>
+                <div class="prose prose-lg max-w-none">
+                    <p>Welcome to Elite Solutions. These Terms of Service ("Terms") govern your use of our website and services. By accessing or using our platform, you agree to be bound by these Terms.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">1. Acceptance of Terms</h3>
+                    <p>By accessing and placing an order with Elite Solutions, you confirm that you are in agreement with and bound by the terms of service contained in the Terms & Conditions outlined below. These terms apply to the entire website and any email or other type of communication between you and Elite Solutions.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">2. Privacy Policy</h3>
+                    <p>We respect your privacy and are committed to protecting your personal data. Our Privacy Policy outlines how we collect, use, and safeguard your information.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">3. User Responsibilities</h3>
+                    <p>Users are responsible for maintaining the confidentiality of their account information, including passwords. Any activities occurring under your account are your responsibility.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">4. Intellectual Property</h3>
+                    <p>All content on this site, including text, graphics, logos, and software, is owned by Elite Solutions and protected by copyright laws. Any unauthorized use is prohibited.</p>
+                    
+                    <div class="image-container my-8">
+                        <img src="https://placehold.co/800x300" alt="Abstract concept of digital agreements with glowing contracts, handshake icons, secure locks, and data streams interconnecting global elements, depicted in a cyberpunk style with blue and purple hues" />
+                        <noscript class="image-fallback">Digital agreements concept image not loaded</noscript>
+                    </div>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">5. Limitation of Liability</h3>
+                    <p>Elite Solutions shall not be liable for any direct, indirect, incidental, special, or consequential damages resulting from your use of our services.</p>
+                    
+                    <p>If you have any questions about these Terms, please contact us.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Privacy Policy Section -->
+        <section id="privacy" class="section">
+            <div class="container mx-auto px-4 py-16 max-w-4xl">
+                <h2 class="text-4xl font-bold text-indigo-600 mb-8">Privacy Policy</h2>
+                <div class="prose prose-lg max-w-none">
+                    <p>At Elite Solutions, we prioritize your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website or use our services.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">1. Information We Collect</h3>
+                    <p>We may collect personal information such as your name, email address, phone number, and billing details when you interact with our services.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">2. How We Use Your Information</h3>
+                    <p>Your information is used to provide our services, improve user experience, communicate with you, and comply with legal obligations.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">3. Data Sharing and Disclosure</h3>
+                    <p>We do not sell or rent your personal information to third parties. We may share information only in limited circumstances, such as with service providers or when required by law.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">4. Data Security</h3>
+                    <p>We implement appropriate security measures to protect your personal information against unauthorized access, alteration, disclosure, or destruction.</p>
+                    
+                    <div class="image-container my-8">
+                        <img src="https://placehold.co/800x300" alt="Conceptual art of data protection with digital shields, locked chains, computer code, global network connections, and a vigilant security camera eye, rendered in a sleek, minimalist digital art style with earthy green and blue tones" />
+                        <noscript class="image-fallback">Data security concept image not loaded</noscript>
+                    </div>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">5. Your Rights</h3>
+                    <p>You have the right to access, update, or delete your personal information. Contact us to exercise these rights.</p>
+                    
+                    <h3 class="text-2xl font-semibold mt-8 mb-4">6. Changes to This Policy</h3>
+                    <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page.</p>
+                    
+                    <p>For more details, please reach out to our support team.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-indigo-600 text-white py-8 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2023 Elite Solutions. All rights reserved.</p>
+            <div class="mt-4 space-x-6">
+                <a href="#landing" id="footer-home" class="hover:text-yellow-400 transition duration-300">Home</a>
+                <a href="#terms" id="footer-terms" class="hover:text-yellow-400 transition duration-300">Terms</a>
+                <a href="#privacy" id="footer-privacy" class="hover:text-yellow-400 transition duration-300">Privacy</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Navigation and Responsiveness -->
+    <script>
+        // Function to switch sections
+        function showSection(sectionId) {
+            document.querySelectorAll('.section').forEach(section => section.classList.remove('active'));
+            document.getElementById(sectionId).classList.add('active');
+        }
+
+        // Desktop navigation
+        document.getElementById('nav-landing').addEventListener('click', () => showSection('landing'));
+        document.getElementById('nav-terms').addEventListener('click', () => showSection('terms'));
+        document.getElementById('nav-privacy').addEventListener('click', () => showSection('privacy'));
+
+        // Mobile navigation
+        document.getElementById('mobile-nav-landing').addEventListener('click', () => {
+            showSection('landing');
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+        document.getElementById('mobile-nav-terms').addEventListener('click', () => {
+            showSection('terms');
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+        document.getElementById('mobile-nav-privacy').addEventListener('click', () => {
+            showSection('privacy');
+            document.getElementById('mobile-menu').classList.add('hidden');
+        });
+
+        // Mobile menu toggle
+        document.getElementById('mobile-menu-toggle').addEventListener('click', () => {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // Footer links
+        document.getElementById('footer-home').addEventListener('click', () => showSection('landing'));
+        document.getElementById('footer-terms').addEventListener('click', () => showSection('terms'));
+        document.getElementById('footer-privacy').addEventListener('click', () => showSection('privacy'));
+
+        // Improved image fallback handling
+        document.querySelectorAll('img').forEach(img => {
+            img.addEventListener('error', function() {
+                this.style.display = 'none'; // Hide broken image
+                this.nextElementSibling.style.display = 'flex'; // Show fallback
+            });
+        });
+
+        // Initialize with landing page and smooth scrolling
+        showSection('landing');
+        window.addEventListener('hashchange', function() {
+            const hash = location.hash.slice(1); // Remove #
+            if (hash === 'terms' || hash === 'privacy' || hash === 'landing') {
+                showSection(hash);
+            }
+        });
+    </script>
+</body>
+</html>
+</content>
+</create_file>
